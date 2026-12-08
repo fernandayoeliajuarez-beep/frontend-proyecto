@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Header from "./components/header.jsx";
-import Clientes from "./components/Clientes.jsx";
-import Libros from "./components/Libros.jsx";
+import Header from "./header.jsx";
+import Clientes from "./Clientes.jsx";
+import Libros from "./Libros.jsx";
 import "./App.css";
 
 function App() {
